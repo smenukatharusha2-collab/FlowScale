@@ -112,6 +112,7 @@ Studio version the image ships.
 
 ## License
 
+
 FlowScale code is MIT-licensed. Third-party algorithm attributions (AMD RCAS/CAS references,
 ONNX Runtime, nlohmann/json) are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 FlowScale is an original implementation; it contains no code from Lossless Scaling, NVIDIA DLSS,
