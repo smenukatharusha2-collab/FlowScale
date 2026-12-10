@@ -339,8 +339,8 @@ void MainWindow::FillRound(const RECT& r, float rad, unsigned rgb, float a) {
     rt_->FillRoundedRectangle({ RF(r), rad, rad }, Brush(rgb, a).Get());
 }
 
-void MainWindow::Txt(const RECT& r, const wchar_t* s, IDWriteTextFormat* f, unsigned rgb, float a) {
-    rt_->DrawTextW(s, UINT32(wcslen(s)), f, RF(r), Brush(rgb, a).Get());
+void MainWindow::Txt(const RECT& r, const wchar_t* s, const CPtr<IDWriteTextFormat>& f, unsigned rgb, float a) {
+    rt_->DrawTextW(s, UINT32(wcslen(s)), f.Get(), RF(r), Brush(rgb, a).Get());
 }
 
 void MainWindow::DrawSlider(const RECT& tr, float t, bool hot) {
